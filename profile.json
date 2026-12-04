@@ -20,13 +20,13 @@
   "hidden": [],
   "hero": {
     "greeting": "Hi, I'm",
-    "name": "Neytron951",
+    "name": "",
     "subtitle": "Android Developer",
     "typing": true,
     "avatarShape": "cookie",
     "chips": [
       {
-        "icon": "brand:android",
+        "icon": "android",
         "label": "Android"
       },
       {
@@ -34,8 +34,8 @@
         "label": "Kotlin"
       },
       {
-        "icon": "brand:archlinux",
-        "label": "Arch"
+        "icon": "brand:linux",
+        "label": "Linux"
       }
     ]
   },
@@ -48,7 +48,7 @@
       },
       {
         "icon": "code",
-        "label": "Kotlin · Jetpack Compose"
+        "label": "Kotlin Jetpack Compoce"
       },
       {
         "icon": "palette",
@@ -96,7 +96,7 @@
     ]
   },
   "projects": {
-    "source": "manual",
+    "source": "pinned",
     "repos": [],
     "overrides": {},
     "empty": "No description yet.",
@@ -127,9 +127,8 @@
       }
     ],
     "variant": "chip",
-    "fill": "filled",
-    "card": true,
-    "shape": "soft"
+    "fill": "tonal",
+    "card": true
   },
   "buttons": {
     "items": [
