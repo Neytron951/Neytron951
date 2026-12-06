@@ -1,5 +1,5 @@
 {
- "key": "b2b3784b",
+ "key": "2c45aceb",
  "stars": 41,
  "contributions": 140,
  "repos": 6,
@@ -119,7 +119,43 @@
   "current": 0,
   "longest": 6
  },
- "pins": [],
+ "pins": [
+  {
+   "name": "Ethereal",
+   "url": "https://github.com/Neytron951/Ethereal",
+   "text": "Ethereal is a tile-based Android launcher. Compose, MVVM-free, minimal.",
+   "fork": false,
+   "stars": 30,
+   "language": "Kotlin",
+   "topics": [
+    "android",
+    "compose",
+    "gplv3",
+    "launcher",
+    "spaces"
+   ]
+  },
+  {
+   "name": "SSHCommander",
+   "url": "https://github.com/Neytron951/SSHCommander",
+   "text": "Cross-platform SSH/SFTP client with terminal, tabs, widgets and biometric auth for Android, Windows or Linux..",
+   "fork": false,
+   "stars": 11,
+   "language": "Kotlin",
+   "topics": [
+    "android",
+    "android-app",
+    "cross-platform",
+    "developer-tools",
+    "devtools",
+    "file-manager",
+    "open-source",
+    "quickstart",
+    "remote",
+    "remote-access"
+   ]
+  }
+ ],
  "all": [
   {
    "name": "Ethereal",
