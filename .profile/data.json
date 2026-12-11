@@ -1,6 +1,6 @@
 {
- "key": "542edfd3",
- "stars": 44,
+ "key": "f355e8df",
+ "stars": 48,
  "contributions": 144,
  "repos": 8,
  "followers": 1,
@@ -180,7 +180,7 @@
    "url": "https://github.com/Neytron951/Zapret_TG-WS_Installer",
    "text": "Установщик zapret и tg-ws-proxy для Arch Linux",
    "fork": false,
-   "stars": 2,
+   "stars": 6,
    "language": "Shell",
    "topics": [
     "installer",
@@ -233,7 +233,7 @@
    "url": "https://github.com/Neytron951/Zapret_TG-WS_Installer",
    "text": "Установщик zapret и tg-ws-proxy для Arch Linux",
    "fork": false,
-   "stars": 2,
+   "stars": 6,
    "language": "Shell",
    "topics": [
     "installer",
