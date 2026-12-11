@@ -1,6 +1,6 @@
 {
- "key": "c136c448",
- "stars": 42,
+ "key": "542edfd3",
+ "stars": 44,
  "contributions": 144,
  "repos": 8,
  "followers": 1,
@@ -125,9 +125,13 @@
    {
     "c": 1,
     "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
     "today": true
    },
-   null,
    null
   ]
  ],
@@ -169,6 +173,22 @@
     "quickstart",
     "remote",
     "remote-access"
+   ]
+  },
+  {
+   "name": "Zapret_TG-WS_Installer",
+   "url": "https://github.com/Neytron951/Zapret_TG-WS_Installer",
+   "text": "Установщик zapret и tg-ws-proxy для Arch Linux",
+   "fork": false,
+   "stars": 2,
+   "language": "Shell",
+   "topics": [
+    "installer",
+    "telegram",
+    "telegram-fix",
+    "tg-ws-proxy-desktop",
+    "zapret-discord-fix",
+    "zapret-youtube-fix"
    ]
   }
  ],
@@ -213,7 +233,7 @@
    "url": "https://github.com/Neytron951/Zapret_TG-WS_Installer",
    "text": "Установщик zapret и tg-ws-proxy для Arch Linux",
    "fork": false,
-   "stars": 0,
+   "stars": 2,
    "language": "Shell",
    "topics": [
     "installer",

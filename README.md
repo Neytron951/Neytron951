@@ -10,6 +10,8 @@
 
 <a href="https://github.com/Neytron951/Ethereal"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-ethereal-dark.svg"><img src="assets/project-ethereal-light.svg" width="49%" alt="Ethereal"></picture></a>&nbsp;<a href="https://github.com/Neytron951/SSHCommander"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-sshcommander-dark.svg"><img src="assets/project-sshcommander-light.svg" width="49%" alt="SSHCommander"></picture></a>
 
+<a href="https://github.com/Neytron951/Zapret_TG-WS_Installer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-zapret-tg-ws-installer-dark.svg"><img src="assets/project-zapret-tg-ws-installer-light.svg" width="49%" alt="Zapret_TG-WS_Installer"></picture></a>
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>
