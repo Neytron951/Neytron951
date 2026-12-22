@@ -1,5 +1,5 @@
 {
- "key": "3b19463d",
+ "key": "edb4661c",
  "stars": 52,
  "contributions": 143,
  "repos": 8,
@@ -110,9 +110,13 @@
    {
     "c": 0,
     "day": 21,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 22,
     "today": true
    },
-   null,
    null,
    null,
    null,
